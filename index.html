@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <meta name="description" content="Екінші дүниежүзілік соғыс ардагері Ишохонов Эрмахонның ерлігі мен өмір жолына арналған деректі естелік беті.">
+    <title>Ишохонов Эрмахон | Екінші дүниежүзілік соғыс ардагері</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #faf8f5;
+            font-family: 'Inter', sans-serif;
+            color: #2c2a28;
+            line-height: 1.55;
+            scroll-behavior: smooth;
+        }
+
+        /* деликатная зернистая текстура (имитация старой бумаги) */
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 0;
+            background-image: radial-gradient(rgba(0,0,0,0.015) 1px, transparent 1px);
+            background-size: 28px 28px;
+        }
+
+        .container {
+            max-width: 860px;
+            width: 90%;
+            margin: 0 auto;
+            padding: 4rem 1.5rem 5rem;
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero-line {
+            width: 80px;
+            height: 2px;
+            background: #d4c9bc;
+            margin-bottom: 2rem;
+            transition: width 0.3s ease;
+        }
+
+        .content-card {
+            background: rgba(255, 255, 245, 0.75);
+            border-radius: 32px;
+            padding: 2rem 2rem 2.8rem;
+            box-shadow: 0 15px 35px -12px rgba(0, 0, 0, 0.05), 0 0 0 1px rgba(0,0,0,0.02);
+            transition: all 0.2s ease;
+            backdrop-filter: blur(0px);
+        }
+
+        h1 {
+            font-family: 'Cormorant Garamond', serif;
+            font-weight: 600;
+            font-size: 3.2rem;
+            letter-spacing: -0.01em;
+            color: #2b2a27;
+            margin-bottom: 0.3rem;
+            line-height: 1.2;
+        }
+
+        .subhead {
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            color: #aa9f90;
+            margin-bottom: 2rem;
+            font-weight: 400;
+            border-left: 2px solid #e2d8ce;
+            padding-left: 1rem;
+        }
+
+        .ornament {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            margin: 1.8rem 0 1.5rem;
+            color: #cbc1b4;
+        }
+        .ornament-line {
+            flex: 1;
+            height: 1px;
+            background: linear-gradient(90deg, #e5dbd0, #d9cec1, #e5dbd0);
+        }
+        .ornament i {
+            font-size: 0.8rem;
+            opacity: 0.7;
+        }
+
+        .bio-text p {
+            margin-bottom: 1.25rem;
+            font-weight: 400;
+            font-size: 1.03rem;
+            color: #3c3a37;
+        }
+
+        .highlight {
+            font-weight: 500;
+            color: #7f6955;
+            border-left: 3px solid #dccfbf;
+            padding-left: 1.2rem;
+            margin: 1.6rem 0;
+            background: rgba(220, 207, 191, 0.1);
+            border-radius: 0 12px 12px 0;
+            transition: all 0.2s;
+        }
+
+        .section-title {
+            display: flex;
+            align-items: center;
+            gap: 0.7rem;
+            font-family: 'Cormorant Garamond', serif;
+            font-weight: 600;
+            font-size: 1.7rem;
+            margin: 2rem 0 1rem 0;
+            color: #2b2a27;
+        }
+        .section-title i {
+            font-size: 1.5rem;
+            color: #bba88e;
+            font-weight: 300;
+        }
+
+        .info-list {
+            list-style: none;
+            margin-top: 0.8rem;
+        }
+        .info-list li {
+            margin-bottom: 0.9rem;
+            display: flex;
+            align-items: baseline;
+            gap: 12px;
+        }
+        .info-list li i {
+            width: 1.5rem;
+            color: #b89b7a;
+            font-size: 1rem;
+            margin-top: 0.2rem;
+        }
+
+        .quiet-quote {
+            margin-top: 2.5rem;
+            padding-top: 1.2rem;
+            text-align: center;
+            font-size: 0.85rem;
+            color: #938976;
+            border-top: 1px solid #eae1d7;
+            font-style: italic;
+        }
+
+        /* 1941–1945 стилизованная метка памяти */
+        .memory-stamp {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.6rem;
+            background: #f2ede7;
+            padding: 0.3rem 1rem;
+            border-radius: 40px;
+            font-size: 0.7rem;
+            letter-spacing: 1px;
+            color: #896e54;
+            margin-top: 1rem;
+        }
+
+        @media (max-width: 650px) {
+            .container {
+                padding: 2rem 1rem 3rem;
+            }
+            .content-card {
+                padding: 1.5rem;
+            }
+            h1 {
+                font-size: 2.4rem;
+            }
+            .section-title {
+                font-size: 1.5rem;
+            }
+            .bio-text p {
+                font-size: 0.98rem;
+            }
+        }
+
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #efebe6;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #cfc3b6;
+            border-radius: 8px;
+        }
+
+        .container:hover .hero-line {
+            width: 120px;
+            background: #b9ab99;
+        }
+
+        .small-dot {
+            width: 4px;
+            height: 4px;
+            background: #cfc2b3;
+            border-radius: 50%;
+            display: inline-block;
+        }
+
+        /* деликатные эффекты при наведении на иконки */
+        .info-list li i {
+            transition: transform 0.2s ease, color 0.2s;
+        }
+        .info-list li:hover i {
+            transform: translateX(3px);
+            color: #9b7c5e;
+        }
+        .section-title i {
+            transition: transform 0.2s;
+        }
+        .section-title:hover i {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="hero-line"></div>
+
+    <div class="content-card">
+        <h1>Ишохонов Эрмахон</h1>
+        <div class="subhead">Екінші дүниежүзілік соғыс ардагері · Жеңіске қосқан үлес</div>
+
+        <div class="bio-text">
+            <p><strong>Ишохонов Эрмахон</strong> — Екінші дүниежүзілік соғыс кезінде соғысқан жауынгерлердің бірі, Орта Азия халықтарының өкілі. Оның есімі – сол сұрапыл жылдардағы мыңдаған ержүрек сарбаздардың ұрпаққа үлгі болар өнегесі.Туған күні мен орны: 1923 жылы 1 қаңтарда Ташкент облысының Калинин ауданында дүниеге келген (кейбір дереккөздерде 1923 жыл нақты күнсіз көрсетілген) .Ермохан Ишхонов Түркістан облысының Сарыағаш ауданында (Қазақстан) тұрады. Құрметті жасына қарамастан, ол белсенді болып қалады және қонақтарды қабылдайды.</p>
+        </div>
+
+        <div class="ornament">
+            <div class="ornament-line"></div>
+            <i class="fas fa-feather-alt" style="font-size: 10px;"></i>
+            <div class="small-dot"></div>
+            <div class="ornament-line"></div>
+        </div>
+
+        <!-- Қысқаша мәлімет -->
+        <div class="section-title">
+            <i class="fas fa-id-card"></i>
+            <span>Қысқаша мәлімет</span>
+        </div>
+        <div class="bio-text">
+            <ul class="info-list">
+                <li><i class="fas fa-user-tag"></i> Қызыл Армия құрамында сарбаз (немесе сержант) болған.</li>
+                <li><i class="fas fa-fist-raised"></i> Фашистік Германияға қарсы шайқастарға қатысқан.</li>
+                <li><i class="fas fa-medal"></i> Майданда ерлік көрсеткен (мұндай жауынгерлер әдетте марапатталған немесе архив құжаттарында аталған).</li>
+            </ul>
+        </div>
+
+        <!-- Соғыспен байланысы -->
+        <div class="section-title">
+            <i class="fas fa-globe-asia"></i>
+            <span>Соғыспен байланысы</span>
+        </div>
+        <div class="bio-text">
+            <ul class="info-list">
+                <li><i class="fas fa-flag-checkered"></i> КСРО жағында нацистік Германия әскерлеріне қарсы соғысқан.</li>
+                <li><i class="fas fa-map-marked-alt"></i> Орта Азиядан шақырылған көптеген жауынгерлер сияқты майданға жіберілген.</li>
+                <li><i class="fas fa-handshake"></i> Мұндай сарбаздардың үлесі жалпы жеңіске маңызды болды.</li>
+            </ul>
+        </div>
+
+        <!-- Архив деректері -->
+        <div class="section-title">
+            <i class="fas fa-archive"></i>
+            <span>Архив деректері</span>
+        </div>
+        <div class="bio-text">
+            <p>Ол туралы ашық деректер өте аз. Әдетте мұндай адамдар туралы мәліметтер:</p>
+            <ul class="info-list">
+                <li><i class="fas fa-folder-open"></i> әскери архивтерде</li>
+                <li><i class="fas fa-scroll"></i> марапатталғандар тізімінде</li>
+                <li><i class="fas fa-book"></i> өңірлік «Естелік кітаптарында» кездеседі.</li>
+            </ul>
+            <div class="highlight">
+                <i class="fas fa-quote-left" style="font-size: 0.8rem; margin-right: 0.6rem;"></i> 
+                Есімі белгісіз болса да, ерлігі ұмытылмайды. Орта Азия жауынгерлерінің Жеңіске қосқан үлесі — тарихтың маңызды беттерінің бірі.
+            </div>
+        </div>
+
+        <!-- Құрмет лебі және естелік үзінді -->
+        <div class="quiet-quote">
+            <i class="fas fa-feather-alt" style="margin-right: 6px; opacity: 0.6;"></i> 
+            Ишохонов Эрмахон және оның замандастары — жеңісті жақындатқан жауынгерлер. Олардың ерлігі мәңгі жадымызда.
+        </div>
+
+        <!-- Кішігірім естелік белгі: жылдар және гвоздика иіні -->
+        <div style="display: flex; justify-content: center; margin-top: 1.8rem;">
+            <div class="memory-stamp">
+                <i class="fas fa-calendar-alt"></i>
+                <span>1941 - 1945</span>
+                <i class="fas fa-star-of-life" style="font-size: 0.6rem;"></i>
+                <span>Жеңіс 80 жылдығына арнау</span>
+            </div>
+        </div>
+
+        <!-- изящная деталь: маленькие точки внизу -->
+        <div style="margin-top: 2rem; display: flex; justify-content: center; gap: 8px;">
+            <span style="width: 6px; height: 6px; background: #dad0c4; border-radius: 50%;"></span>
+            <span style="width: 6px; height: 6px; background: #dad0c4; border-radius: 50%;"></span>
+            <span style="width: 20px; height: 1px; background: #dad0c4; margin: 2.5px 0;"></span>
+            <span style="width: 6px; height: 6px; background: #dad0c4; border-radius: 50%;"></span>
+            <span style="width: 6px; height: 6px; background: #dad0c4; border-radius: 50%;"></span>
+        </div>
+    </div>
+</div>
+
+<script>
+    (function() {
+        // Плавное появление карточки
+        const card = document.querySelector('.content-card');
+        if(card) {
+            card.style.opacity = '0';
+            card.style.transform = 'translateY(12px)';
+            card.style.transition = 'opacity 0.6s cubic-bezier(0.2, 0.9, 0.4, 1), transform 0.6s ease';
+            window.addEventListener('DOMContentLoaded', () => {
+                setTimeout(() => {
+                    card.style.opacity = '1';
+                    card.style.transform = 'translateY(0)';
+                }, 80);
+            });
+        }
+        
+        // Декоративное изменение фона для highlight при наведении
+        const highlights = document.querySelectorAll('.highlight');
+        highlights.forEach(el => {
+            el.addEventListener('mouseenter', () => {
+                el.style.transition = 'all 0.2s';
+                el.style.backgroundColor = 'rgba(220, 207, 191, 0.25)';
+                el.style.borderLeftColor = '#b29678';
+            });
+            el.addEventListener('mouseleave', () => {
+                el.style.backgroundColor = 'rgba(220, 207, 191, 0.1)';
+                el.style.borderLeftColor = '#dccfbf';
+            });
+        });
+
+        // Микро-анимация для заголовков секций (лёгкий "дрожащий" эффект иконок при клике - элегантность)
+        const sectionTitles = document.querySelectorAll('.section-title');
+        sectionTitles.forEach(title => {
+            title.addEventListener('click', (e) => {
+                const icon = title.querySelector('i');
+                if(icon) {
+                    icon.style.transform = 'scale(1.12)';
+                    setTimeout(() => {
+                        icon.style.transform = '';
+                    }, 200);
+                }
+            });
+        });
+
+        // Дополнительная деликатная подсветка строк с информацией (для тактильной вовлеченности)
+        const infoItems = document.querySelectorAll('.info-list li');
+        infoItems.forEach(item => {
+            item.style.transition = 'background-color 0.15s';
+            item.addEventListener('mouseenter', () => {
+                item.style.backgroundColor = 'rgba(219, 204, 187, 0.08)';
+                item.style.borderRadius = '12px';
+                item.style.paddingLeft = '6px';
+            });
+            item.addEventListener('mouseleave', () => {
+                item.style.backgroundColor = 'transparent';
+                item.style.paddingLeft = '0px';
+            });
+        });
+
+        // Легкий параллакс-эффект для линии hero-line (незначительное смещение)
+        const heroLine = document.querySelector('.hero-line');
+        if(heroLine) {
+            window.addEventListener('mousemove', (e) => {
+                const mouseX = e.clientX / window.innerWidth;
+                const moveX = (mouseX - 0.5) * 6;
+                heroLine.style.transform = `translateX(${moveX}px)`;
+            });
+            heroLine.addEventListener('mouseleave', () => {
+                heroLine.style.transform = 'translateX(0px)';
+            });
+        }
+
+        // Легкое свечение для memory-stamp при наведении
+        const stamp = document.querySelector('.memory-stamp');
+        if(stamp) {
+            stamp.addEventListener('mouseenter', () => {
+                stamp.style.transform = 'scale(1.02)';
+                stamp.style.transition = 'transform 0.2s';
+                stamp.style.backgroundColor = '#ede6df';
+            });
+            stamp.addEventListener('mouseleave', () => {
+                stamp.style.transform = 'scale(1)';
+                stamp.style.backgroundColor = '#f2ede7';
+            });
+        }
+
+        // Динамический эффект для титульной цитаты (quiet-quote)
+        const quoteBlock = document.querySelector('.quiet-quote');
+        if(quoteBlock) {
+            quoteBlock.addEventListener('mouseenter', () => {
+                quoteBlock.style.borderTopColor = '#cdbfae';
+                quoteBlock.style.transition = 'border-top-color 0.2s';
+            });
+            quoteBlock.addEventListener('mouseleave', () => {
+                quoteBlock.style.borderTopColor = '#eae1d7';
+            });
+        }
+    })();
+</script>
+</body>
+</html>
